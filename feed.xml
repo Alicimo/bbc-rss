@@ -5,9 +5,147 @@
     <link>https://www.bbc.com/news</link>
     <description>Stories discovered in BBC News' Most read list, retained after they leave. Unofficial feed.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:21:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:40:39 GMT</lastBuildDate>
     <ttl>15</ttl>
     <atom:link href="http://tiefenbacher.dev/bbc-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Keep AI under human control or risk extinction, Anthropic investor warns</title>
+      <link>https://www.bbc.com/news/articles/c6wy48yv4xw7o</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/c6wy48yv4xw7o</guid>
+      <description>&lt;p&gt;Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects &amp;quot;human extinction in the next few years&amp;quot;.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;A leading investor in Anthropic has said he does not believe any government "has realised what is actually going to happen in the next few years" if they do not take steps to regulate AI development.&lt;/p&gt;
+&lt;p&gt;Billionaire Skype co-founder Jaan Tallinn told the BBC that if there were no action to stop artificial intelligence from exceeding human control then he expected "extinction in the next few years".&lt;/p&gt;
+&lt;p&gt;He also called for a moratorium on the further training of AI models, warning of the risk of them being able to expand their own capabilities without human involvement.&lt;/p&gt;
+&lt;p&gt;Tallinn, who co-founded the University of Cambridge's Centre for the Study of Existential Risk, is one of a growing number of tech industry figures to have called for better safeguards.&lt;/p&gt;
+&lt;p&gt;Global regulations have struggled to keep pace with recent AI development, with governments around the world having diverse responses to the rise of the technology.&lt;/p&gt;
+&lt;p&gt;"I do think there is kind of increased awareness among the governments, but I think they're still like nowhere," Tallinn told the BBC's Sunday with Laura Kuenssberg.&lt;/p&gt;
+&lt;p&gt;"I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it."&lt;/p&gt;
+&lt;p&gt;But he said there had been steps in the right direction, citing the Trump administration - which has broadly welcomed AI development and been light-touch when it comes to regulating the industry - stopping the public release of one of Anthropic's most advanced models.&lt;/p&gt;
+&lt;p&gt;AI capabilities were now "accelerating exponentially, exactly because the AI capabilities themselves are feeding back into creating more AI capabilities and faster, so that process needs to stop", the Estonian investor said.&lt;/p&gt;
+&lt;p&gt;Tallinn added that this was why he felt there ought to be a moratorium on AI training - when models are given data to learn from.&lt;/p&gt;
+&lt;p&gt;He said current AI models could continue to be used while "[we] put ourselves in a better position so we could take the next steps more carefully and [in a way that is] more informed".&lt;/p&gt;
+&lt;p&gt;There has been pressure from the industry on governments to show that guardrails on AI development were keeping pace with the technology's capability.&lt;/p&gt;
+&lt;p&gt;But some have dismissed calls from the industry as an effort by major AI developers to cement their dominance over rivals, while others have questioned why the industry cannot regulate itself.&lt;/p&gt;
+&lt;p&gt;Several AI leaders and industry insiders have issued similarly stark predictions as Tallinn, who was also an early investor in Google DeepMind, another AI company.&lt;/p&gt;
+&lt;p&gt;Anthropic, in which Tallinn is an investor and which produces the AI model Claude, was first listed as a public company a fortnight ago.&lt;/p&gt;
+&lt;p&gt;Concerns were raised over the summer when there was a string of high-profile resignations from Anthropic and OpenAI over apparent safety concerns.&lt;/p&gt;
+&lt;p&gt;In August, a group of 100 firms - including Google, Microsoft, Anthropic and OpenAI - &lt;a href="https://www.bbc.co.uk/news/articles/cwyz11475l1o"&gt;signed an open letter&lt;/a&gt; calling on countries and organisations to increase their cyber defences alongside the proliferation of AI.&lt;/p&gt;
+&lt;p&gt;Hackers have recently launched &lt;a href="https://www.bbc.co.uk/news/articles/c64gnrgdxex7o"&gt;successful attacks on the Department of Work and Pensions&lt;/a&gt; and &lt;a href="https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"&gt;the Canadian government&lt;/a&gt; using AI, while several government websites &lt;a href="https://www.bbc.co.uk/news/articles/cwm23e6pe93mo"&gt;were temporarily taken offline&lt;/a&gt; after cyber-security researchers alerted them to a flaw with a programming language they had found using AI.&lt;/p&gt;
+&lt;p&gt;Critics, including some in Silicon Valley, view AI leaders' striking predictions &lt;a href="https://www.bbc.co.uk/news/articles/cq635037g18o"&gt;as a way to generate hype for their products&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Prime Minister Andy Burnham this week said "we all need to be concerned" about the speed of AI development but not "alarmed".&lt;/p&gt;
+&lt;p&gt;Big tech firms involved in AI development - including Nvidia, Google and Microsoft - have also &lt;a href="https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"&gt;agreed to 10 principles for guiding AI development&lt;/a&gt; at a summit convened by King Charles III in September.&lt;/p&gt;
+&lt;p&gt;Meanwhile, the MI6 chief has warned that the risks from AI are "potentially catastrophic", saying it is essential to work with China to keep humans in control.&lt;/p&gt;
+&lt;p&gt;Blaise Metreweli told a forum in Qatar on Saturday that her agency had been closely tracking the global threats posed by AI, including its use in the development of chemical, biological or autonomous weapons, as well as attacks on critical infrastructure.&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 05 Dec 2026 11:40:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>Five killed and foreign hostages seized in militant attack on Pakistan mine</title>
+      <link>https://www.bbc.com/news/articles/cm782xw1dw56o</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cm782xw1dw56o</guid>
+      <description>&lt;p&gt;Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Five people have been killed and 14 wounded in a militant attack on a mining project in Balochistan, Pakistan, according to a senior official in the region.&lt;/p&gt;
+&lt;p&gt;About two dozen hostages are being held by the attackers, including at least two Australians and at least two South Africans, according to reports.&lt;/p&gt;
+&lt;p&gt;Four civilians and a member of security staff were killed "during the terrorist attack and subsequent exchange of fire", Balochistan's Chief Minister Sarfaz Bugti said on Saturday.&lt;/p&gt;
+&lt;p&gt;Three militants were also killed in the attack at the Reko Diq project in Chagai District, Bugti added.&lt;/p&gt;
+&lt;p&gt;Barrick Mining Corporation confirmed the attack, saying the safety of staff was its "utmost priority" and it was "working closely with local government authorities to respond".&lt;/p&gt;
+&lt;p&gt;Bugti said more than 950 people, including foreign nationals, "have so far been safely secured" by security forces.&lt;/p&gt;
+&lt;p&gt;Australia had earlier confirmed "at least two" Australians were among around 30 miners seized at the project run by the Canadian company Barrick Mining Corporation.&lt;/p&gt;
+&lt;p&gt;The South African High Commission in Islamabad also told the BBC it believed that at least two South Africans were taken.&lt;/p&gt;
+&lt;p&gt;Reko Diq is one of the largest undeveloped copper-gold projects in the world, according to the company. It lies around 310 miles (500km) west of the provincial capital Quetta, near Pakistan's borders with Iran and Afghanistan.&lt;/p&gt;
+&lt;p&gt;Local government officials initially said the Balochistan Liberation Army (BLA), was behind the incident. The separatists are a proscribed terrorist group in Pakistan and Western countries including the UK and the US.&lt;/p&gt;
+&lt;p&gt;The BLA and other rebel groups have waged a decades-long insurgency seeking independence and has launched numerous deadly attacks, often targeting police stations, railway lines and highways.&lt;/p&gt;
+&lt;p&gt;However, the Balochistan Liberation Front (BLF), a different separatist group, has claimed responsibility for the attack, and footage released by the group appeared to show a group of hostages being held.&lt;/p&gt;
+&lt;p&gt;A BLF spokesman said the group's fighters had entered the mining site after using explosives to destroy an entrance gate.&lt;/p&gt;
+&lt;p&gt;The British Foreign Office advises against all travel to the Balochistan.&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 05 Dec 2026 11:40:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>'There's no way to prepare': The Americans who have witnessed firing squad executions</title>
+      <link>https://www.bbc.com/news/articles/crp3eze24w1po</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/crp3eze24w1po</guid>
+      <description>&lt;p&gt;The Fort Hood attacker&amp;#x27;s death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;
+&lt;strong&gt;This story contains details that may be distressing&lt;/strong&gt;
+&lt;/p&gt;
+&lt;p&gt;Ricky Sims wore a pair of boots his grandparents had gifted him, as he watched the man convicted of their brutal murders die by firing squad just 15 feet away from him.&lt;/p&gt;
+&lt;p&gt;"I did not lose a bit of sleep over it," Sims, 42, told the BBC. Since childhood, he said, he believed that "if you do wrong, you pay the price that is sentenced to you."&lt;/p&gt;
+&lt;p&gt;Sims attended the 2025 execution of Brad Sigmon, who was convicted of the 2001 murders of his grandparents David and Gladys Larke. Sigmon's death was just one of six firing squad executions carried out in the US since the death penalty was reintroduced in 1976.&lt;/p&gt;
+&lt;p&gt;And on Saturday, the United States military is scheduled to execute Fort Hood shooter Nidal Hasan by firing squad in Texas. The former Army major and psychiatrist opened fire on fellow soldiers at the base in 2009, killing 13 and wounding more than 30 before a Fort Hood police officer shot and incapacitated him. The incident remains the deadliest mass shooting at a US military installation.&lt;/p&gt;
+&lt;p&gt;Once a common form of execution, especially in the military, death by firing squad is a rare occurrence in the US. It is legal in only five states - Idaho, Mississippi, Oklahoma, South Carolina and Utah.&lt;/p&gt;
+&lt;p&gt;The last military execution by firing squad was in 1945. Eddie Slovik, a 24-year-old draftee, had deserted from the US Army front lines in France. A dozen Army shooters raised their guns before a sergeant ordered them to fire in a courtyard on the outskirts of a French village on a frigid January day.&lt;/p&gt;
+&lt;p&gt;"I don't believe anybody who was there will ever forget one thing, the sharp crack of that volley echoing across the snow in those hills followed by an almost perfect silence. Not a sound," a witness recalled in 1954 book The Execution of Private Slovik.&lt;/p&gt;
+&lt;p&gt;Over 80 years after the deserter's death, the US Department of Justice announced in April 2026 that it was again approving firing squads for federal death penalty cases.&lt;/p&gt;
+&lt;p&gt;Hasan's execution - and its unusual method - had been recommended by Secretary of Defence Pete Hegseth and approved by US President Donald Trump.&lt;/p&gt;
+&lt;p&gt;It was initially scheduled to be livestreamed.&lt;/p&gt;
+&lt;p&gt;"People need to understand," Hegseth said on 7 October, "there are serious consequences for these types of things."&lt;/p&gt;
+&lt;p&gt;Public uproar followed; even Vice-President JD Vance said he would not watch it. Trump announced a week later that the execution would no longer be publicly shown but that victims' relatives would be able to watch it in person.&lt;/p&gt;
+&lt;p&gt;Few Americans have witnessed US firing squad executions in recent times, their numbers limited to mostly journalists, relatives, lawyers, law enforcement and prison officials.&lt;/p&gt;
+&lt;p&gt;Of the six firing squad executions that have happened since the death penalty was reinstated, South Carolina-based Associated Press reporter Jeffrey Collins has witnessed half of them.&lt;/p&gt;
+&lt;p&gt;The state resumed firing squad executions in 2025 after difficulties securing lethal injection drugs&lt;strong&gt;.&lt;/strong&gt; Collins had previously covered other executions - but the firing squad, he said, was very different.&lt;/p&gt;
+&lt;p&gt;"There's no way to prepare for it until you actually get in there and see it and actually experience it," Collins, 52, told BBC News.&lt;/p&gt;
+&lt;p&gt;"It's much faster than any other method of execution… firing squad is instantaneous."&lt;/p&gt;
+&lt;p&gt;In South Carolina, witnesses are ushered into a viewing room where talking is forbidden. Journalists submit to searches beforehand, with phones and even watches prohibited, said Ted Clifford, who covered South Carolina's third firing squad execution last year for The State newspaper.&lt;/p&gt;
+&lt;p&gt;"You're immediately in a room where you know someone is going to die - and it was built for the express purpose of killing somebody," Clifford told the BBC.&lt;/p&gt;
+&lt;p&gt;A curtain is drawn over a window, and when it's raised, the inmate is just a short distance away, already strapped into a chair, facing a wall. The state's electric chair - which hasn't been used since 2008 - is visible but covered.&lt;/p&gt;
+&lt;p&gt;There is no audible countdown before the shooters open fire.&lt;/p&gt;
+&lt;p&gt;"It's just nerve-wracking," Collins said.&lt;strong&gt; &lt;/strong&gt;In South Carolina, firing squads are comprised of three volunteers.&lt;/p&gt;
+&lt;p&gt;All observers present, witnesses said, startle or flinch at the sound of the "loud crack" of gunfire.&lt;/p&gt;
+&lt;p&gt;The entire process, said reporter Clifford, "is incredibly abrupt and incredibly brutal - and, at the same time, about as sanitised as they can make it, about as solemn as they can make it".&lt;/p&gt;
+&lt;p&gt;The AP's Collins said that when inmate Mikal Mahdi, who was sentenced to death for the murder of an off-duty police officer, was shot, he "made some sounds that sounded like sounds of discomfort".&lt;/p&gt;
+&lt;p&gt;An autopsy later determined only two bullets, not three, hit Mahdi. According to a pathologist hired by his legal team, the bullets struck lower than expected and he remained conscious and likely in pain for up to a minute.&lt;/p&gt;
+&lt;p&gt;The South Carolina Corrections Department denied that the execution was botched.&lt;/p&gt;
+&lt;p&gt;For Sims, who'd watched his grandparents' killer executed the month beforehand, the firing squad was "more humane than any way that my grandparents died".&lt;/p&gt;
+&lt;p&gt;He's of the opinion, however, that even lethal injection is too humane.&lt;/p&gt;
+&lt;p&gt;"I've had to put down my horses, and I've had to put down my dogs," the maintenance worker said. "I don't believe a murderer should get the same rights as a pet."&lt;/p&gt;
+&lt;p&gt;Other victim relatives, though, feel differently.&lt;/p&gt;
+&lt;p&gt;When Ronnie Lee Gardner was executed in Utah in 2010 after murdering three people, two families sent representatives to witness the firing squad.&lt;/p&gt;
+&lt;p&gt;The third family, of victim Michael Burdell, opposed the punishment entirely. They said the 36-year-old lawyer, shot during Gardner's unsuccessful courthouse escape attempt, was a pacifist and would not have wanted his killer put to death.&lt;/p&gt;
+&lt;p&gt;His niece, Donna Taylor, joined Gardner's relatives for a vigil outside the prison while other victims' families watched him die from behind bulletproof glass.&lt;/p&gt;
+&lt;p&gt;Burdell's family had wanted justice and to keep Gardner off the streets, Taylor told the BBC - but the death penalty sentence "just made everybody stop in their tracks".&lt;/p&gt;
+&lt;p&gt;"The state wants to kill somebody for our sake, in our name? I don't think anybody was comfortable with that."&lt;/p&gt;
+&lt;p&gt;Gardner's appeals went on for nearly 25 years - and Taylor was at a church camp when she spotted a news report announcing the execution was finally happening within days.&lt;/p&gt;
+&lt;p&gt;"I saw Ronnie Gardner on the TV screen, and I could see the light in him," said Taylor, now 53. "It wasn't there before. And I did not understand how anybody could execute someone with that light in him."&lt;/p&gt;
+&lt;p&gt;Taylor is not unilaterally opposed to the death penalty but believes it should be applied only if there is no other way of keeping a dangerous person from inflicting more pain on society.&lt;/p&gt;
+&lt;p&gt;When it comes to firing squad versus other protocols, Taylor said that "any execution is awful - so arguing over methods is getting lost in the weeds".&lt;/p&gt;
+&lt;p&gt;Both she and reporter Clifford, separately, expressed their relief that the Fort Hood attacker's execution will not be livestreamed, contrary to Secretary of Defence Pete Hegseth's initial plan.&lt;/p&gt;
+&lt;p&gt;But Clifford, more than a year after witnessing a firing squad execution, still stresses the need for accountability and objective recording in any instance of capital punishment.&lt;/p&gt;
+&lt;p&gt;"I think it's incredibly important that, if we do it, it is a measured process of law with the most transparency that we can have, without it becoming a public spectacle," he said.&lt;/p&gt;
+&lt;p&gt;"We should never take it lightly that we are giving the state the power to kill someone."&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 05 Dec 2026 11:40:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?</title>
+      <link>https://www.bbc.com/news/articles/cwvg2vqem094o</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cwvg2vqem094o</guid>
+      <description>&lt;p&gt;Waltz is set to take over in January, after the role was left vacant following Katie Zacharia&amp;#x27;s five-day tenure in October.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;US Ambassador to the UN Mike Waltz has been appointed Donald Trump's new White House press secretary.&lt;/p&gt;
+&lt;p&gt;The US president's announcement on Friday comes seven weeks after conservative commentator Katie Zacharia resigned following a five-day tenure in the role.&lt;/p&gt;
+&lt;p&gt;Waltz, 52, is a retired military colonel and a former Republican congressman for Florida, but he is perhaps best known for the five months he served as Trump's national security adviser in 2025.&lt;/p&gt;
+&lt;p&gt;He was removed from the position after mistakenly adding a journalist to a group chat on the messaging platform Signal, where high-ranking security officials were discussing sensitive military plans in Yemen.&lt;/p&gt;
+&lt;p&gt;After that incident, Waltz became Trump's envoy in the United Nations.&lt;/p&gt;
+&lt;p&gt;He is slated to take up the press secretary job on 1 January, though it is unclear who will cover the role in the meantime.&lt;/p&gt;
+&lt;h2&gt;Who is Mike Waltz?&lt;/h2&gt;
+&lt;p&gt;Waltz was born on 31 January 1974 to a single mother, and grew up in Jacksonville, Florida.&lt;/p&gt;
+&lt;p&gt;He was educated at a public, non-fee paying school in the city before attending the Virginia Military Institute, a prestigious military college.&lt;/p&gt;
+&lt;p&gt;Waltz is married to Julia Nesheiwat, a former US Army intelligence officer and homeland security adviser to the first Trump administration. They have one child together, and, according to US media reports, he has another child from a previous marriage.&lt;/p&gt;
+&lt;h2&gt;Military veteran and a congressman&lt;/h2&gt;
+&lt;p&gt;After graduating in 1996, Waltz embarked on a military career which took him on combat tours in Afghanistan, the Middle East and Africa.&lt;/p&gt;
+&lt;p&gt;He was an officer in the US Army Special Forces, also known as the Green Berets, which is a specialised team that carries out guerrilla-style anti-insurgency work abroad. According to his LinkedIn, Waltz served in the US Army for 27 years.&lt;/p&gt;
+&lt;p&gt;Though he served in the George W Bush administration as a defence policy director and a counter-terrorism adviser, Waltz began his career as an elected politician in 2018.&lt;/p&gt;
+&lt;p&gt;It was then that he entered the House of Representatives after winning Florida's 6th congressional district on a Republican ticket.&lt;/p&gt;
+&lt;p&gt;The district was previously held by former US presidential candidate Ron DeSantis, who left Congress to become Florida governor.&lt;/p&gt;
+&lt;p&gt;During his three terms in Congress, Waltz cultivated a reputation as one of the legislature's staunchest China hawks, repeatedly describing the US as in "a cold war" with the Chinese Communist Party (CPC).&lt;/p&gt;
+&lt;p&gt;In 2021, he led calls for the US to boycott the 2022 Winter Olympic Games in Beijing, introducing an unsuccessful resolution that cited human rights abuses by China.&lt;/p&gt;
+&lt;h2&gt;What was the 'Signalgate' scandal?&lt;/h2&gt;
+&lt;p&gt;After Donald Trump won a second term as US president, Waltz was appointed national security adviser in January 2025.&lt;/p&gt;
+&lt;p&gt;The key role advises the president on the US response to foreign threats.&lt;/p&gt;
+&lt;p&gt;Waltz held the position for 101 days before &lt;a href="https://www.bbc.co.uk/news/articles/c4gdyx8v5y5o"&gt;stepping down after mistakenly including the Atlantic editor-in-chief Jeffrey Goldberg in a Signal chat&lt;/a&gt; that included high-ranking officials planning military strikes in Yemen.&lt;/p&gt;
+&lt;p&gt;Goldberg reported on his participation and the chat's contents in a piece for The Atlantic.&lt;/p&gt;
+&lt;p&gt;"I take full responsibility. I built the group," Waltz later told Fox News, adding it was "embarrassing".&lt;/p&gt;
+&lt;p&gt;The incident, which became known as "Signalgate", threw the White House into turmoil and sparked a debate about the administration's cybersecurity.&lt;/p&gt;
+&lt;p&gt;In the fallout, Waltz was moved to the role of US ambassador to the UN role, where he has spearheaded the "Munga" (Make the United Nations Great Again) campaign. A central plank of the initiative is about cutting what he calls "wasteful spending" to a "bloated UN".&lt;/p&gt;</content:encoded>
+      <pubDate>Sat, 05 Dec 2026 11:40:39 GMT</pubDate>
+    </item>
     <item>
       <title>Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'</title>
       <link>https://www.bbc.com/news/articles/c3zxv7r15wpno</link>
