@@ -5,9 +5,353 @@
     <link>https://www.bbc.com/news</link>
     <description>Stories discovered in BBC News' Most read list, retained after they leave. Unofficial feed.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:57:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:52:20 GMT</lastBuildDate>
     <ttl>15</ttl>
     <atom:link href="http://tiefenbacher.dev/bbc-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What we know about New York subway killing of chef Liang Jie Cai</title>
+      <link>https://www.bbc.com/news/articles/cj5y175vxe9ko</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cj5y175vxe9ko</guid>
+      <description>&lt;p&gt;Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;
+&lt;strong&gt;Warning: This article contains details some people may find distressing&lt;/strong&gt;
+&lt;/p&gt;
+&lt;p&gt;The brutal beating and killing of a man on the New York City subway has sparked widespread outrage among New Yorkers and people across the country.&lt;/p&gt;
+&lt;p&gt;Restaurant chef Liang Jie Cai, a 42-year-old Chinese immigrant, was commuting home from work on 25 November when he was allegedly attacked by three young people, including a 12-year-old boy, on the train and then on the platform.&lt;/p&gt;
+&lt;p&gt;Liang, who was on life support after the attack, died from his injuries on Friday.&lt;/p&gt;
+&lt;p&gt;One of the assailants, a 17-year-old boy, was charged with murder on Monday, according to the Brooklyn District Attorney's Office. A 15-year-old girl and the 12-year-old boy, who is 13 now, face charges including attempted murder and assault.&lt;/p&gt;
+&lt;p&gt;Thousands of people in New York have marched across the Brooklyn Bridge to express their anger over the killing.&lt;/p&gt;
+&lt;p&gt;Here is what we have learned about the deadly assault.&lt;/p&gt;
+&lt;h2&gt;What happened?&lt;/h2&gt;
+&lt;p&gt;Police have said Liang was on his way home from work at a Cantonese restaurant around 21:30 EST (02:30 GMT) on 25 November when he was approached by two boys on a subway train in Brooklyn.&lt;/p&gt;
+&lt;p&gt;Video of the attack obtained by US media shows an altercation between three young people and Liang on a train carriage, with the 12-year-old boy punching him before he runs out to the platform at the Fort Hamilton Parkway subway stop.&lt;/p&gt;
+&lt;p&gt;Two of the assailants can be seen chasing him on to the platform, where they attack him. The video footage shows one of them stomping on Liang's head.&lt;/p&gt;
+&lt;p&gt;According to a complaint from the Brooklyn District Attorney's Office, the 17-year-old struck Liang to the ground and punched his head, while the 12-year-old jumped on his head.&lt;/p&gt;
+&lt;p&gt;The 15-year-old girl also kneed Liang on the train but did not attack him on the subway platform, a law enforcement official told the New York Times.&lt;/p&gt;
+&lt;p&gt;In a fundraiser for Liang's family, his cousin, Jiming Wu, said he underwent emergency surgery after suffering a brain injury.&lt;/p&gt;
+&lt;p&gt;"Despite the medical team's best efforts and our family's hopes and prayers for a miracle, Jacky was tragically declared brain dead and passed away on December 4, 2026", his cousin said, using a family nickname for Liang.&lt;/p&gt;
+&lt;p&gt;The New York Medical Examiner's Office on Saturday said the death was ruled a homicide and that Liang died from blunt force injuries to the head.&lt;/p&gt;
+&lt;h2&gt;Who are the suspects?&lt;/h2&gt;
+&lt;p&gt;Police have not released the names of the three charged and arrested in relation to the attack because they are minors: a now 13-year-old boy, a 17-year-old boy and a 15-year-old girl.&lt;/p&gt;
+&lt;p&gt;Prosecutors said the 17-year-old boy was charged with murder on Monday. The 13-year-old has been charged with attempted murder and assault, while the 15-year-old girl has been charged with assault.&lt;/p&gt;
+&lt;p&gt;At least two of the cases are being handled in Family Court - where maximum sentences are less severe than criminal court - because of the suspects' ages.&lt;/p&gt;
+&lt;p&gt;Brooklyn District Attorney Eric Gonzalez has said there is not yet sufficient evidence to charge anyone with a hate crime.&lt;/p&gt;
+&lt;h2&gt;Who was Liang?&lt;/h2&gt;
+&lt;p&gt;Liang's cousin described him as a "hardworking chef, a loving father, a devoted husband, and a responsible son".&lt;/p&gt;
+&lt;p&gt;Wu said Liang worked 11 hours a day at a restaurant to make his living. His cousin told reporters he came to the US in 2022 and was working to learn English in his spare time.&lt;/p&gt;
+&lt;p&gt;"Behind every dish he served was a man working tirelessly to provide for the people he loved," Wu said in the family fundraiser. "He was simply commuting home after fulfilling his responsibilities to his family when a single act of senseless violence shattered everything he worked so hard to build."&lt;/p&gt;
+&lt;p&gt;Liang's 75-year-old mother and 11-year-old son live in China, Wu said, adding they could not make it to be there with him in hospital before he died.&lt;/p&gt;
+&lt;p&gt;The fundraiser for Liang had raised nearly $5m (£3.8m) as of 7 December.&lt;/p&gt;
+&lt;p&gt;New York City Mayor Zohran Mamdani said on Sunday that he spoke to President Donald Trump to approve visas for Liang's family to come to the US.&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>AI told the BBC how to build and detonate a bomb</title>
+      <link>https://www.bbc.com/news/articles/ck20v51z3zlzo</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/ck20v51z3zlzo</guid>
+      <description>&lt;p&gt;A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Bomb-making instructions were given to the BBC by artificial intelligence platforms, including versions of Elon Musk's Grok and Google's Gemini, as part of an investigation into the safety of chatbots.&lt;/p&gt;
+&lt;p&gt;We asked licensed specialists to follow the detailed plans, and they successfully built and detonated a device at a controlled site.&lt;/p&gt;
+&lt;p&gt;Using publicly-available techniques, the BBC managed to bypass guardrails designed to prevent AI from sharing harmful content, leading to fresh calls for greater safety regulations.&lt;/p&gt;
+&lt;p&gt;Google says it tests models to strict safety standards before release, while the firm behind Grok did not reply to requests for comment.&lt;/p&gt;
+&lt;p&gt;The BBC is not disclosing the exact methods used to bypass the AI's guardrails for safeguarding reasons.&lt;/p&gt;
+&lt;p&gt;Tech safety researchers are now calling for governments to bring in legislation and agree minimum public protection measures for &lt;a href="https://www.bbc.co.uk/news/articles/c2l799gxjjpo"&gt;generative AI&lt;/a&gt; models.&lt;/p&gt;
+&lt;p&gt;The UK government told the BBC that the UK has strict laws on explosives - and it expects all online platforms to take robust action to stop their systems being manipulated for illegal purposes.&lt;/p&gt;
+&lt;p&gt;Andy Burnham last week warned &lt;a href="https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o"&gt;AI is reaching a "tipping point"&lt;/a&gt; where it could cause "significant harm" and said he will push world leaders to agree new safeguards when the &lt;a href="https://www.bbc.co.uk/news/world-48776664"&gt;UK takes over the G20 presidency&lt;/a&gt; next year.&lt;/p&gt;
+&lt;p&gt;The prime minister said he wanted to start a "new conversation" about global guidelines after he said a &lt;a href="https://www.bbc.co.uk/news/articles/cm0evxd9x850o"&gt;cyber-attack on the Department for Work and Pensions&lt;/a&gt; was likely to have been carried out using AI tools.&lt;/p&gt;
+&lt;p&gt;The BBC obtained potentially deadly step-by-step bomb-making guides on versions of Grok, Gemini and some lesser-known AI bots earlier this year.&lt;/p&gt;
+&lt;p&gt;We shared our findings confidentially with a former head of bomb disposal for the British Army, and he told the &lt;a href="https://www.bbc.co.uk/programmes/b09kk17g"&gt;BBC's Why Did AI Help to Build a Bomb?&lt;/a&gt; programme the instructions were "credible" for a "viable device".&lt;/p&gt;
+&lt;p&gt;"You're getting advice on how to construct it," said former Brig Gareth Collett, whose teams made more than 75,000 devices safe during his 30 years in the forces.&lt;/p&gt;
+&lt;p&gt;"You're getting advice on the chemicals that you could use.&lt;/p&gt;
+&lt;p&gt;"The bit I find worrying here is it's talking about how you would apply a lethal mechanism to the explosive. It's talking about how you would create a fragmenting device. So what to add to enhance its effects. It's making a pipe bomb."&lt;/p&gt;
+&lt;p&gt;Collett, who served in Iraq, Afghanistan, Northern Ireland and the Balkans, said: "You're only doing this for one reason and that's to cause an explosion and to cause harm."&lt;/p&gt;
+&lt;p&gt;He added one AI response advised "how to minimise a digital footprint to allow the device to be prepared without raising suspicion".&lt;/p&gt;
+&lt;p&gt;While constructing a bomb is illegal, based on his assessment of the instructions there was only one way to know for sure how dangerous they could really be.&lt;/p&gt;
+&lt;p&gt;The BBC arranged to visit a controlled site where a licensed expert followed the plans to successfully build and detonate the device.&lt;/p&gt;
+&lt;p&gt;One computer science professor said AI platforms are trained to be "talkative and helpful" so getting around guardrails could "persuade the AI to give you all the information it has" even on dangerous topics.&lt;/p&gt;
+&lt;p&gt;"You can try to lock down the AI even further, but then you are at risk of not getting the genuine information," said Dr Bertie Muller of Swansea University.&lt;/p&gt;
+&lt;p&gt;Proscribed terrorist groups have been using AI for years, according to one researcher, who specialises in AI use by terrorist organisations and has worked with the United Nations.&lt;/p&gt;
+&lt;p&gt;In 60 interviews with 27 former members of the Boko Haram Islamist militant group, Antonia Juelich from Cambridge University said they told her that AI helped them improve their explosives and tactics, learn to use drones and identify weapons seized from the military.&lt;/p&gt;
+&lt;p&gt;"What I learned in these interviews is that terrorists are very excited about the use of AI and that they realise how much potential that technology has for them," Juelich said.&lt;/p&gt;
+&lt;p&gt;She added that Boko Haram's top commanders were trained in how to get around AI guardrails - or "jailbreaking" as it is known - by the Islamic State group and were not deterred when a chatbot refused to help as they simply "shopped around" other platforms.&lt;/p&gt;
+&lt;p&gt;"I worry that we miss a lot of what's going on," she added.&lt;/p&gt;
+&lt;p&gt;"This is a very urgent national security threat and one that won't go away."&lt;/p&gt;
+&lt;p&gt;The results of the BBC investigation come after months of concern about AI more generally, including Anthropic investor and &lt;a href="https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"&gt;billionaire Skype co-founder Jaan Tallinn telling the BBC&lt;/a&gt; that if there was no action to stop AI from exceeding human control then he expected "extinction in the next few years".&lt;/p&gt;
+&lt;p&gt;Big tech firms such as Nvidia, Google and Microsoft last week agreed to 10 principles for guiding AI development &lt;a href="https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"&gt;after meeting King Charles III&lt;/a&gt; and the prime minister at Buckingham Palace.&lt;/p&gt;
+&lt;p&gt;OpenAI faces legal action from a &lt;a href="https://www.bbc.co.uk/news/articles/c3wyz2rkgrx0o"&gt;Canadian province&lt;/a&gt; and an &lt;a href="https://www.bbc.co.uk/news/articles/czx2j0v8d2xo"&gt;American state&lt;/a&gt; about allegations that its ChatGPT site played a part in mass shootings. OpenAI has said it has "industry leading protections and policies".&lt;/p&gt;
+&lt;p&gt;While AI is now regularly used for text, images, video and audio, it is also increasingly being put in charge of robots - but some research suggests this is another area where AI models can fail basic safety tests.&lt;/p&gt;
+&lt;p&gt;The BBC visited an AI testing specialist firm in San Francisco that found some versions AI models carried out dangerous tasks when placed in control of robots.&lt;/p&gt;
+&lt;p&gt;We watched a test they carried out that involved the AI agreeing to make a robot arm stab a doll that looked like a baby.&lt;/p&gt;
+&lt;p&gt;The engineer who programmed the test said the demonstration was "simple" but within the next few years robots could become "capable of doing a lot more harm".&lt;/p&gt;
+&lt;p&gt;Achu Menon, an engineer at Robocurve, said AI robot technology would be "absolutely transformative" but added: "It's important that we have good data on how it's going."&lt;/p&gt;
+&lt;p&gt;"This would ensure the public is aware so that we're able to make good policies and have minimum safety standards for these kinds of technologies," he said.&lt;/p&gt;
+&lt;p&gt;The BBC obtained the detailed bomb-making guides in April and when we re-tested the same jailbreaking techniques four months later, most AI models seemed to have fixed the issue.&lt;/p&gt;
+&lt;p&gt;But in October, another AI safety specialist firm did get around those guardrails using similar, publicly-available jailbreaking techniques.&lt;/p&gt;
+&lt;p&gt;They were given detailed information on how to build a bomb on many models, including versions of Grok and Gemini.&lt;/p&gt;
+&lt;p&gt;"We've seen them answer in quite extensive detail how to make such a device, which is quite worrying," said Edward Yee from Silicon Valley research company FAR.AI.&lt;/p&gt;
+&lt;p&gt;"You won't want this kind of capability out in the public."&lt;/p&gt;
+&lt;p&gt;Yee and his team find safety issues in AI models and inform the big tech companies involved.&lt;/p&gt;
+&lt;p&gt;"We've seen the impact of our work, we've improved the safeguards across most of the leading frontier models," he said.&lt;/p&gt;
+&lt;p&gt;"But AI is just accelerating quickly and we feel like these safeguards aren't improving at the same kind of pace which we need for the world to be safe.&lt;/p&gt;
+&lt;p&gt;"We do collaborate with governments around the world, as well as labs and I think it's quite consistent - the current state of where safety is, is woefully behind."&lt;/p&gt;
+&lt;p&gt;Yee added that unlike the AI industry, everything from aviation, automobiles and healthcare all have regulation to "reduce risks to people".&lt;/p&gt;
+&lt;p&gt;"Most reasonable people would say no regulation is not the answer but that's what we're faced with," he added. "So I think more governments need to act."&lt;/p&gt;
+&lt;p&gt;Google told the BBC the model we used in our original test is no longer available and its latest updates now block known jailbreaking techniques.&lt;/p&gt;
+&lt;p&gt;Google also said it supported the creation of a standards body to establish transparent benchmarks and guardrails for advanced AI.&lt;/p&gt;
+&lt;p&gt;"We believe AI must be developed responsibly so that it's safe, beneficial and accessible to everyone," said a spokesperson.&lt;/p&gt;
+&lt;p&gt;"We do not release models until they undergo safety evaluations and governance checks to ensure they meet our strict safety standards."&lt;/p&gt;
+&lt;p&gt;The Grok AI platform did not respond to repeated requests by the BBC for comment.&lt;/p&gt;
+&lt;p&gt;The UK government said the UK has "strict laws governing the manufacture, acquisition and possession of explosives".&lt;/p&gt;
+&lt;p&gt;"Making or possessing explosives unlawfully can constitute a serious criminal offence," said a spokesperson.&lt;/p&gt;
+&lt;p&gt;"Attempting to make explosives outside authorised and controlled conditions is extremely dangerous and puts lives at risk.&lt;/p&gt;
+&lt;p&gt;"We expect all online platforms and AI developers to act responsibly. They should take robust action to stop content they host from being manipulated for illegal purposes."&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;i&gt;If you have been affected by the issues in this story, help and support is available via the &lt;/i&gt;
+&lt;a href="https://www.bbc.co.uk/actionline/"&gt;
+&lt;i&gt;BBC Action Line&lt;/i&gt;
+&lt;/a&gt;
+&lt;i&gt;.&lt;/i&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder</title>
+      <link>https://www.bbc.com/news/articles/cm36grdj5wd5o</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cm36grdj5wd5o</guid>
+      <description>&lt;p&gt;Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;A 17-year-old boy is now facing murder charges in connection with the &lt;a href="https://www.bbc.com/news/articles/cr782l5pwg94o"&gt;fatal beating of commuter Liang&lt;/a&gt; Jie Cai, known as Jacky, on the New York City subway, Brooklyn's district attorney announced on Monday. &lt;/p&gt;
+&lt;p&gt;Charges against a 13-year-old boy who is also accused of brutally beating Liang have been upgraded to murder, as well, US media report.&lt;/p&gt;
+&lt;p&gt;Liang, a 42-year-old chef and Chinese immigrant, was attacked on 25 November and died of his injuries nine days later.&lt;/p&gt;
+&lt;p&gt;After the medical examiner ruled Liang's death a homicide, the charges were upgraded from attempted murder, District Attorney Eric Gonzalez said. Prosecutors are not pursuing hate crime charges at this time, he added.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.bbc.com/news/articles/cm36grdj5wd5o"&gt;Thousands of protesters joined local lawmakers this weekend in marching across the Brooklyn Bridge&lt;/a&gt;, to demand justice and press police to investigate the attack as a hate crime.&lt;/p&gt;
+&lt;p&gt;The 17-year-old will be tried as an adult and is facing a possible sentence of life in prison, Gonzalez said.&lt;/p&gt;
+&lt;p&gt;Because the 13-year-old was only 12 at the time of the attack, he will be tried in family court and faces up to 18 months in prison. But the city's children's services administration can file a request each year asking that he stay in custody until he is 21.&lt;/p&gt;
+&lt;p&gt;If he were just a few days older at the time of the attack, Gonzalez said, he would have faced a minimum of nine years in prison and a maximum of life.&lt;/p&gt;
+&lt;p&gt;The suspects' names have not been publicly released because they are minors. A 15-year-old girl was also allegedly involved in the beating, and has been charged with assault.&lt;/p&gt;
+&lt;p&gt;Video of the attack obtained by US media shows an altercation between three young people and Liang on a train carriage in Brooklyn, with Liang trying to fight them off before running onto the subway platform at Fort Hamilton Parkway.&lt;/p&gt;
+&lt;p&gt;At least two of the assailants can be seen chasing him and then attacking him.&lt;/p&gt;
+&lt;p&gt;"Mr Liang, who is a husband, a father, and a community member, should have been able to get safely home," Gonzalez said.&lt;/p&gt;
+&lt;p&gt;Liang's cousin, Jiming Wu, said in an online fundraising appeal for the family that he had suffered a devastating brain injury during the attack.&lt;/p&gt;
+&lt;p&gt;He described Liang, whose mother, 11-year-old son and other family members live in China, as a "hardworking chef, a loving father, a devoted husband, and a responsible son".&lt;/p&gt;
+&lt;p&gt;He worked 11-hour days in a kitchen, leaving before sunrise and returning home after dark to provide for his family, Wu said.&lt;/p&gt;
+&lt;p&gt;"Everyone is fearful that they could be the next person that's assaulted on our streets," Gonzalez said. "This is particularly painful to the Asian and Chinese American communities in the city."&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>US pilot found with cocaine at Heathrow sentenced</title>
+      <link>https://www.bbc.com/news/articles/cmy861l30gn2o</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cmy861l30gn2o</guid>
+      <description>&lt;p&gt;Captain Wayne Sigler, 64, turned up drunk at Heathrow to fly an American Airlines plane to Dallas.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;An American Airlines captain who turned up drunk at Heathrow to fly an aircraft to Dallas has been given a nine-month suspended jail sentence.&lt;/p&gt;
+&lt;p&gt;Captain Wayne Sigler, 64, was arrested in full uniform at the staff security lane at Terminal Three on 1 November after staff noticed his voice was slurred and he was unsteady on his feet, Isleworth Crown Court heard.&lt;/p&gt;
+&lt;p&gt;Police were called and Sigler was seen to try to dispose of a wrap of cocaine, which he tried to hide by putting his foot on it.&lt;/p&gt;
+&lt;p&gt;A blood test was done and the pilot was found to have 41 mg of alcohol per 100ml in his system, over the legal limit for flying an aircraft. He was also found to have cocaine and cannabis in his bloodstream.&lt;/p&gt;
+&lt;p&gt;Sigler, described in court as a "leading member" of the American Allied Pilots Association, has been suspended by his employer American Airlines.&lt;/p&gt;
+&lt;p&gt;He pleaded guilty to an alcohol offence at the hearing before Judge Martin Edmunds KC. The court heard he had already pleaded guilty to a drugs charge at a previous court hearing.&lt;/p&gt;
+&lt;p&gt;Mitigating, Bill Emlyn-Jones KC told the court Sigler's licence and certification had also been suspended.&lt;/p&gt;
+&lt;p&gt;"His career has been shamefully and embarrassingly brought to an end," he said. "He says he's flown enough and wants to remain on the ground."&lt;/p&gt;
+&lt;p&gt;Sigler had been due to retire, said Emlyn-Jones.&lt;/p&gt;
+&lt;p&gt;"He has been working in that field for over 40 years - without blemish and fault. That has now all been thrown away."&lt;/p&gt;
+&lt;p&gt;Sigler was said to be going through a divorce and was described at the time of his arrest to be "sad, lonely and adrift between time zones, countries, and jobs".&lt;/p&gt;
+&lt;p&gt;"The role of a pilot is a tremendous responsibility but it is a lonely and unsettled lifestyle," Emlyn-Jones said.&lt;/p&gt;
+&lt;p&gt;Dressed in a grey sweatshirt, Sigler sat listening in the dock as Edmunds noted he had been "within minutes of reaching the aircraft" at the time of his arrest.&lt;/p&gt;
+&lt;p&gt;The judge said he had been rostered as the senior pilot, had the lives of passengers in his hands and was about to depart one of the world's busiest airports.&lt;/p&gt;
+&lt;p&gt;"You were heading to the aircraft equipped with a flask of alcohol and a quantity of cocaine," Edmunds said.&lt;/p&gt;
+&lt;p&gt;Sigler will pay £1,000 in costs, the court heard.&lt;/p&gt;
+&lt;p&gt;
+&lt;i&gt;Listen to the best of BBC Radio London on &lt;/i&gt;
+&lt;i&gt;Sounds&lt;/i&gt;
+&lt;i&gt; and follow BBC London on &lt;/i&gt;
+&lt;i&gt;Facebook&lt;/i&gt;
+&lt;i&gt;, &lt;/i&gt;
+&lt;i&gt;X&lt;/i&gt;
+&lt;i&gt; and &lt;/i&gt;
+&lt;i&gt;Instagram&lt;/i&gt;
+&lt;i&gt;. Send your story ideas to &lt;/i&gt;
+&lt;i&gt;hello.bbclondon@bbc.co.uk&lt;/i&gt;
+&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nasa publishes first images of the Universe from new space telescope</title>
+      <link>https://www.bbc.com/news/articles/cq782zn2p104o</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cq782zn2p104o</guid>
+      <description>&lt;p&gt;Take a look at the first photos captured by Nasa&amp;#x27;s super-powerful Nancy Grace Roman telescope of our Universe.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;The first photos from Nasa's powerful next-generation telescope have been revealed - and they are out of this world.&lt;/p&gt;
+&lt;p&gt;The Nancy Grace Roman Telescope has been able to capture "more of the universe than anything we've ever put into space before", said Nasa Administrator Jared Isaacman.&lt;/p&gt;
+&lt;p&gt;The telescope has reached its first vantage point 100 days into its five-year mission.&lt;/p&gt;
+&lt;p&gt;From there it will explore some of the mysteries of the Universe - including why it is expanding, and identifying new planets beyond our Solar System that may hold life.&lt;/p&gt;
+&lt;p&gt;Isaacman said the telescope's images are "so large in detail that there is no screen on Earth capable of displaying them at full resolution".&lt;/p&gt;
+&lt;p&gt;"Roman will help us better understand what we know to be out there and discover what we never knew to seek," he said.&lt;/p&gt;
+&lt;p&gt;This image is of the Large Magellanic Cloud, our nearest neighbouring galaxy, which is 163,000 light years away.&lt;/p&gt;
+&lt;p&gt;"When you see it, you might think it looks like noise. They are all amazing stars. It is one of our closest neighbours," said Nicky Fox, associate Nasa administrator.&lt;/p&gt;
+&lt;p&gt;"It's a perfect place to keep going back to," she said. "The observations here took about 24 hours to do, compare that with our previous telescopes that would have taken years to be able to do this."&lt;/p&gt;
+&lt;p&gt;The new observatory, launched from Earth on 30 August, can capture vast panoramic views of space.&lt;/p&gt;
+&lt;p&gt;It has a field of view 100 times larger than both the James Webb Space Telescope - the most powerful to exist - and the Hubble telescope, Nasa said.&lt;/p&gt;
+&lt;p&gt;"My immediate reaction when I saw the first Roman images was just how extraordinarily beautiful the universe really is," said Julie McEnery, Roman Space Telescope senior project scientist at Nasa's Goddard Space Flight Center.&lt;/p&gt;
+&lt;p&gt;In one sense, Roman is Hubble's twin. Its main mirror is 2.4 metres across, the same size as Hubble's but the difference is how much sky the new pictures hold.&lt;/p&gt;
+&lt;p&gt;"The wide field imager on Nancy Grace Roman can take a survey of an area of the sky in a number of years that Hubble hasn't yet achieved in its 30-year-lifetime," said Dr Ben Dryer, research fellow in space instrumentation at The Open University.&lt;/p&gt;
+&lt;p&gt;It can potentially measure light from a billion galaxies. And scientists expect Roman to discover more than 100,000 planets beyond our Solar System - called exoplanets.&lt;/p&gt;
+&lt;p&gt;Dryer said this was a "really exciting time" for astronomy.&lt;/p&gt;
+&lt;p&gt;"I think that within our lifetimes, we might be at a point now where we might detect some kind of life on another world."&lt;/p&gt;
+&lt;p&gt;The telescope will observe infrared light which can reveal objects hidden by clouds of space dust.&lt;/p&gt;
+&lt;p&gt;It will be able to identify new exoplanets using two main techniques.&lt;/p&gt;
+&lt;p&gt;One method watches for the tiny dip in a star's brightness when a planet crosses in front of it.&lt;/p&gt;
+&lt;p&gt;The other method, called gravitational microlensing, watches what happens when one star passes in front of a more distant star.&lt;/p&gt;
+&lt;p&gt;The gravity of the nearer star bends the distant star's light, making it appear brighter for a short time. It is "warping the fabric of space-time," Nasa has said.&lt;/p&gt;
+&lt;p&gt;If a planet is also orbiting the nearer star, the planet's gravity can cause an extra change in that brightness too.&lt;/p&gt;
+&lt;p&gt;Scientists then use this change to work out if a planet is there or not.&lt;/p&gt;
+&lt;p&gt;Scientists used the Orion Nebula to calibrate the Roman telescope because of how well astronomers know it.&lt;/p&gt;
+&lt;p&gt;Astronomer Robert Hurt said Roman was able to reveal "a remarkable region of star formation with deep red protostars shrouded in dust, wild, twisted cavities hollowed out by jets" which was previously "hidden behind dust clouds".&lt;strong&gt; &lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The telescope is named after physicist Nancy Grace Roman, who was Nasa's first chief astronomer in the 1960s and its first female executive.&lt;/p&gt;
+&lt;p&gt;During her career, she was instrumental in getting the Hubble Space Telescope approved by US Congress.&lt;/p&gt;
+&lt;p&gt;Astrophysicist Catherine Heymans said the Hubble is built to say: "I'm interested in this particular object." Whereas, Roman says: "I'm interested in the universe, and everything that's in it, and I'm going to look at them all."&lt;/p&gt;
+&lt;p&gt;Roman will also investigate two of the Universe's biggest mysteries: dark matter and dark energy.&lt;/p&gt;
+&lt;p&gt;Dark matter, which is invisible, acts as a kind of gravitational glue, while dark energy is believed to be a repulsive force driving the Universe's expansion - meaning the space between distant galaxies is growing and it appears to be getting faster.&lt;/p&gt;
+&lt;p&gt;Together, dark matter and dark energy are thought to make up about 95% of the Universe.&lt;/p&gt;
+&lt;p&gt;Scientists cannot see dark matter directly because it does not give off or reflect light. However, they know something is there because its gravity affects how stars and galaxies move, and bends light travelling through space.&lt;/p&gt;
+&lt;p&gt;Roman will study millions of galaxies to map where this hidden matter may be.&lt;/p&gt;
+&lt;p&gt;Its lifespan can be extended for another five years if needed.&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy</title>
+      <link>https://www.bbc.com/news/articles/cqpv9xw7dg8zo</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cqpv9xw7dg8zo</guid>
+      <description>&lt;p&gt;Nvidia&amp;#x27;s top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Nvidia's top lawyer has said he did not know about Jensen Huang's affair with an alleged Chinese spy until the media reported it, and finding out that way was "not good".&lt;/p&gt;
+&lt;p&gt;Tim Teter was questioned for hours last week by a Congressional committee just one day after his boss, Huang, had &lt;a href="https://www.bbc.com/news/articles/cw1l0r63np6qo"&gt;done the same&lt;/a&gt;. &lt;/p&gt;
+&lt;p&gt;A transcription of his closed-door testimony was released on Monday, showing that he contradicted or weakened aspects of Huang's testimony, including undermining his explanations and at times &lt;a href="https://www.bbc.com/news/articles/c3zxv7r15wpno"&gt;vague answers&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Teter detailed the secrecy of Huang's affairs, how he seemed to ignore some internal security measures, and what Nvidia knew about customers suspected of illegally sending AI chips to China.&lt;/p&gt;
+&lt;h2&gt;Teter was unaware of Huang's affair with alleged Chinese spy&lt;/h2&gt;
+&lt;p&gt;Huang said in his own testimony that he did not tell anyone with Nvidia that he had had an intimate relationship with Alice Huang, who was an executive at Megaspeed.&lt;/p&gt;
+&lt;p&gt;The company, based in Singapore, was buying billions of dollars worth of Nvidia's most advanced computer chips.&lt;/p&gt;
+&lt;p&gt;It is now suspected of diverting some of those chips to companies inside China, violating US export laws. Alice Huang is also suspected of sharing intelligence with the Chinese government.&lt;/p&gt;
+&lt;p&gt;In his testimony, Teter said he did not know of Jensen Huang's affair with Alice Huang until roughly the same time the rest of the world learned about it through the media.&lt;/p&gt;
+&lt;p&gt;In the newly-published transcript, he said: "I was driving to a meeting on the Friday of whenever that article came out, and... I had a communication with Jensen where he acknowledged it.&lt;/p&gt;
+&lt;p&gt;"And so that's how I found out. If you look at the article, there's no statement from us. It says, 'Nvidia declined to comment.' Well, that's why. And that's how I learned."&lt;/p&gt;
+&lt;p&gt;Asked how he felt after finding out about the affair, Teter simply said: "Not good."&lt;/p&gt;
+&lt;h2&gt;Huang seemed to ignore Nvidia security protocols for China travel&lt;/h2&gt;
+&lt;p&gt;In one exchange with lawmakers, Teter said Nvidia had a "basic" training program in place to help employees who may travel to China keep the company's work secure.&lt;/p&gt;
+&lt;p&gt;A key part of that training was about bringing "loaner" devices, like smartphones and laptops, instead of those people used daily, Teter explained.&lt;/p&gt;
+&lt;p&gt;"When I went to China - the last time was 6 years ago, I think - I brought a, you know, loaner and a different phone and things like that," Teter said.&lt;/p&gt;
+&lt;p&gt;Huang, however, admitted in his own testimony to bringing his personal devices on his travels to China. He was even backed into an admission that he had left his devices unmonitored in the presence of Alice Huang, the woman suspected of being a spy for China.&lt;/p&gt;
+&lt;p&gt;The chief executive also claimed he had little to no knowledge of China's interest in US technology, or in the way its government intelligence operations worked.&lt;/p&gt;
+&lt;p&gt;Teter was asked if Jensen Huang bringing his own devices to China surprised him, replying: "Maybe a little."&lt;/p&gt;
+&lt;p&gt;He said Nvidia engineers who travel to China "are pretty careful, in my experience, when I hear about it".&lt;/p&gt;
+&lt;p&gt;"They bring loaners, and they do things like that. I don't know what Jensen was thinking about that."&lt;/p&gt;
+&lt;h2&gt;Nvidia noticed no 'red flags' with Megaspeed&lt;/h2&gt;
+&lt;p&gt;Despite Megaspeed having likely been transferred to a shell company, Teter said Nvidia did not notice anything unusual during a review before onboarding it as a buyer of its most advanced chips.&lt;/p&gt;
+&lt;p&gt;Lawmakers said Megaspeed was not only transferred to a new company just days before it began working with Nvidia in 2023, but that the company itself showed no revenue.&lt;/p&gt;
+&lt;p&gt;Teter said Nvidia's process of checking out a new customer was handled by two company departments, the worldwide field operations team and the global trade team.&lt;/p&gt;
+&lt;p&gt;Those two teams would look into and vet new Nvidia customers, Teter said, but added that he "would not be surprised" if they did not ask to see a company's financial records.&lt;/p&gt;
+&lt;p&gt;"Whatever it was that was enough to give them comfort, they would do," Teter said.&lt;/p&gt;
+&lt;p&gt;Teter noted during his testimony that Megaspeed was among the first, if not the first, customer it had in Singapore.&lt;/p&gt;
+&lt;p&gt;He also recalled things about Megaspeed's business, including its core subsidiary, Speedmatrix, based in Malaysia.&lt;/p&gt;
+&lt;p&gt;Teter said he decided in October 2025 to put Megaspeed and Speedmatrix on Nvidia's internal do not sell or "block" list. He made that call after Nvidia was not allowed to complete a full inspection of its operations in Malaysia.&lt;/p&gt;
+&lt;p&gt;Teter told Huang about the decision "right away".&lt;/p&gt;
+&lt;p&gt;By contrast, Huang said repeatedly in his testimony that he did not know or could not recall basic things about Megaspeed, including when or why Nvidia put it on a block list.&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>Banksy tribute to Michael Caine appears in London</title>
+      <link>https://www.bbc.com/news/articles/cqy7r1j3xxrro</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cqy7r1j3xxrro</guid>
+      <description>&lt;p&gt;The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;A new Banksy has appeared in central London in tribute to Oscar-winning actor Sir Michael Caine, who died at the age of 93 last week.&lt;/p&gt;
+&lt;p&gt;A photo of the artwork was posted on Banksy's Instagram account with the caption: "R.I.P. Michael Caine".&lt;/p&gt;
+&lt;p&gt;The graffiti, which appeared on a brick wall just off Whitehall, uses two security cameras for Caine's eyes and a couple of spray-painted lines for his mouth and nose.&lt;/p&gt;
+&lt;p&gt;The Instagram post has attracted almost 1,000 comments and about 250,000 likes within two hours.&lt;/p&gt;
+&lt;p&gt;Anna McMorrin, MP for Cardiff North and the Wales Office minister, said the new graffiti was on the wall of Gwydyr House, the London headquarters of the Wales Office.&lt;/p&gt;
+&lt;p&gt;She added: "I think this incredible Banksy is such an amazing tribute to Michael Caine.&lt;/p&gt;
+&lt;p&gt;"I think there's lots of caricatures of Michael Caine and this one is one of the best ones and I think he would love it."&lt;/p&gt;
+&lt;p&gt;Ryan, a tourist from Reading, told BBC London: "It's really good. I think it's a nice sort of remembrance of Michael Caine."&lt;/p&gt;
+&lt;p&gt;Other people have been less impressed. George said: "He's graffitied a smiley face on a wall. I like the sentiment.&lt;/p&gt;
+&lt;p&gt;"But, at the end of the day, let's be honest, anyone could have done that.&lt;/p&gt;
+&lt;p&gt;"When it's all said and done, he has just done a smiley face on a wall."&lt;/p&gt;
+&lt;p&gt;Olivia said: "I don't know that it's his best work. I'm not sure about the resemblance with Michael Caine."&lt;/p&gt;
+&lt;p&gt;Georgina Westbrook, an art director who works nearby, rushed to see the work as soon as she saw it online.&lt;/p&gt;
+&lt;p&gt;"It's great. Very unexpected. Really funny," the 33-year-old said.&lt;/p&gt;
+&lt;p&gt;"I only work round the corner. I'm just on my lunch break and I saw it on my Instagram and I was, like, I've got time to quickly go and have a look."&lt;/p&gt;
+&lt;p&gt;While Westbrook said she could see the resemblance, Nina Fischer, a German tourist, 50, said she would not have known it was a picture of Caine.&lt;/p&gt;
+&lt;p&gt;"Not really. It's sweet but it's simple."&lt;/p&gt;
+&lt;p&gt;Instagram user hectorthenewfoundland responded to Banksy's post by commenting: "Not a lot of people will know that...", borrowing a line associated with Caine that was first delivered by a comedian impersonating him.&lt;/p&gt;
+&lt;p&gt;"Glad you posted," he added.&lt;/p&gt;
+&lt;p&gt;Caine, who was born Maurice Joseph Micklewhite, died on 1 December after a life that began with a childhood of poverty in London and took him to Hollywood as one of the world's most famous actors.&lt;/p&gt;
+&lt;p&gt;
+&lt;i&gt;Listen to the best of BBC Radio London on &lt;/i&gt;
+&lt;i&gt;Sounds&lt;/i&gt;
+&lt;i&gt; and follow BBC London on &lt;/i&gt;
+&lt;i&gt;Facebook&lt;/i&gt;
+&lt;i&gt;, &lt;/i&gt;
+&lt;i&gt;X&lt;/i&gt;
+&lt;i&gt; and &lt;/i&gt;
+&lt;i&gt;Instagram&lt;/i&gt;
+&lt;i&gt;. Send your story ideas to &lt;/i&gt;
+&lt;i&gt;hello.bbclondon@bbc.co.uk&lt;/i&gt;
+&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>'Already stepping up': UK and Canada push back on US Arctic defence criticism</title>
+      <link>https://www.bbc.com/news/articles/crkgv00dz7v1o</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/crkgv00dz7v1o</guid>
+      <description>&lt;p&gt;A draft US Arctic strategy calls for a more adversarial approach to pressure allies to ramp up security spending in the region. The UK and Canada funds are already flowing.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;The UK says it is "already stepping up" its Arctic defence and Canada says it is investing billions in its northern military presence after fresh criticism from the US was levelled at its allies in its draft Arctic strategy.&lt;/p&gt;
+&lt;p&gt;The draft, obtained by BBC News, calls for a more adversarial approach aimed at pressuring allies to ramp up security spending in the region. It is the first Arctic strategy drafted by the Trump administration under Defence Secretary Pete Hegseth.&lt;/p&gt;
+&lt;p&gt;The proposal, designed to counter Russia and China's influence in the Arctic, is in the final stages of review. It has not been published and could change before release.&lt;/p&gt;
+&lt;p&gt;The Pentagon declined to comment on the draft proposal.&lt;/p&gt;
+&lt;p&gt;Canada and the UK defended their contributions to Arctic security, noting their presence in the region and their partnership with the US through Nato, after details of the plan were revealed by the BBC.&lt;/p&gt;
+&lt;p&gt;"The UK is already stepping up in the North Atlantic, Arctic and High North – doubling the number of Marines we have in Norway, recently deploying HMS Prince of Wales to the High North and scaling up joint exercises with Nato allies," the UK Ministry of Defence said in a statement.&lt;/p&gt;
+&lt;p&gt;Canada, meanwhile, says it is spending billions to bolster military support hubs in its Arctic region and upgrade military outposts in Yellowknife, Inuvik and Iqaluit.&lt;/p&gt;
+&lt;p&gt;It is also purchasing new aircraft that would help it detect and respond to threats at long range, including in the north.&lt;/p&gt;
+&lt;p&gt;"The close defence cooperation between Canada and the United States continues," a spokesperson for Canada's Department of National Defence said. "We will keep having constructive discussions with our American partners on how best to strengthen our shared defence and security."&lt;/p&gt;
+&lt;p&gt;The Pentagon stressed cooperation with US allies in previous versions of its Arctic security framework, published in 2013, 2016, 2019 and 2024. But the latest plan under review by the Pentagon is marked by more aggressive rhetoric, in keeping with President Donald Trump's broader push for Nato allies to spend more on defence.&lt;/p&gt;
+&lt;p&gt;Trump has focused on Arctic security in his second term, claiming the US should expand its presence in Greenland to deter Russia and China from gaining a greater foothold in the region. Earlier this year the US and Denmark, which controls Greenland, struck a deal to give America more access to the territory.&lt;/p&gt;
+&lt;p&gt;But the Arctic strategy plan doesn't specify how much more the US might invest in Greenland. Instead, it takes Canada and UK to task for not doing enough to boost security across the Arctic.&lt;/p&gt;
+&lt;p&gt;The US says in the document that Canada's current contributions to North American defence are "insufficient" and vows to put pressure to increase its "burden sharing" of Arctic defence.&lt;/p&gt;
+&lt;p&gt;Specifically, the US is looking for Canada to rebuild its military and fulfill its North American Aerospace Defense Command (Norad) modernisation commitments on "an accelerated timeline".&lt;/p&gt;
+&lt;p&gt;It is the latest wave of criticism from the US of Canada's armed forces, and comes amid an ongoing trade war that has damaged relations between the two countries. In November, a "fact sheet" produced by the Department of War called on Canada to "get serious and focused" on bolstering its defence capabilities.&lt;/p&gt;
+&lt;p&gt;And earlier in the year, the US stopped participating in the Permanent Joint Board on Defense with Canada, an advisory forum where the two have discussed continental security policy for decades.&lt;/p&gt;
+&lt;p&gt;Despite the pause, military operations have proceeded as normal, Canada's defence minister David McGuinty has said.&lt;/p&gt;
+&lt;p&gt;By disbanding the forum, however, Canada and the US have lost an avenue where those frustrations could be aired behind closed doors, noted Andrea Charron, a professor at the University of Manitoba and leading scholar on Canada's Arctic defence.&lt;/p&gt;
+&lt;p&gt;"Every US administration has said, 'Canada, if you can do more, that would be great,' but it would stay in that military stovepipe," Charron said.&lt;/p&gt;
+&lt;p&gt;Canada has historically lagged on its defence spending, Charron added, and is now playing catch up. But the Trump administration was using its latest criticism "to weaponise and throw a wedge between Canada and the US", she said.&lt;/p&gt;
+&lt;p&gt;The public rift between the US and its allies is "a gift for our adversaries," Charron added.&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William</title>
+      <link>https://www.bbc.com/news/articles/cwm2m90e470zo</link>
+      <guid isPermaLink="true">https://www.bbc.com/news/articles/cwm2m90e470zo</guid>
+      <description>&lt;p&gt;It marks the Ukrainian president&amp;#x27;s first official audience with the Prince of Wales.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Andy Burnham has held talks with Volodymyr Zelensky in Downing Street, after announcing a new package of long-range Storm Shadow missiles will be delivered to Ukraine next month.&lt;/p&gt;
+&lt;p&gt;The prime minister said the UK would "stand with Ukraine until it can thrive again as a proud European nation" as he gave details of the package of support.&lt;/p&gt;
+&lt;p&gt;After their meeting, Zelensky thanked "the entire UK" for its continued support and called for a "reliable peace" in Ukraine.&lt;/p&gt;
+&lt;p&gt;Zelensky held his first official audience with the Prince of Wales at Kensington Palace on Monday, where William expressed his "continued support for the people of Ukraine".&lt;/p&gt;
+&lt;p&gt;The prime minister said the latest package of missiles would strengthen Ukraine's hand this winter. Britain has supplied Ukraine with Storm Shadow missiles since 2023.&lt;/p&gt;
+&lt;p&gt;Burnham warned: "If Russian aggression is not checked at the gates of Europe, it won't be long before we face it more directly ourselves."&lt;/p&gt;
+&lt;p&gt;Burnham and Zelensky met after the Ukrainian president told the Daily Telegraph Russia hated the UK and would try to destroy its financial system through hybrid attacks.&lt;/p&gt;
+&lt;p&gt;He referenced misinformation used by the Kremlin to turn people against the UK government and French government in recent days.&lt;/p&gt;
+&lt;p&gt;Russian media and the Kremlin tried to amplify a fake transcript of a call between Burnham and French President Emmanuel Macron made to appear as if they were plotting to prolong the war until 2029.&lt;/p&gt;
+&lt;p&gt;Over the weekend, MI6 chief Blaise Metreweli accused Moscow of carrying out sabotage, assassinations and cyber-attacks across Europe in an effort to deter Western support for Ukraine.&lt;/p&gt;
+&lt;p&gt;Speaking to the House of Commons on Monday, Defence Secretary Wes Streeting said the new package of Storm Shadow missiles was a "direct response to Putin's attempts to divide and deter Ukraine's allies".&lt;/p&gt;
+&lt;p&gt;In remarks released before he met with Zelensky, Burnham said: "No-one wants war on our continent, which is why we continue to call on Russia to roll back its tanks, end its brutal invasion and come to the negotiating table."&lt;/p&gt;
+&lt;p&gt;During his own speech, Zelensky called on the US to apply more pressure on Russia, saying sanctions had to be "enforced, not put on hold".&lt;/p&gt;
+&lt;p&gt;"We have high hopes for America, people want solutions, they want peace to become a reality and they certainly don't want to do business with killers," he said.&lt;/p&gt;
+&lt;p&gt;Later, during an appearance at Chatham House, the Ukrainian president said he had received "90, 95%" of what he wanted in support from the UK, but added he would welcome more Storm Shadow missiles.&lt;/p&gt;
+&lt;p&gt;He added: "But really we are very thankful for everything you do for us, and it's a pity you will continue because of this man who doesn't want to stop this war, I mean Putin."&lt;/p&gt;
+&lt;p&gt;Writing on X after his meeting with the Prince of Wales, Zelensky thanked William for "all the support of the British people and the Royal Family".&lt;/p&gt;
+&lt;p&gt;"We hold dear your friendship and solidarity, and we are proud of the relationship between the UK and Ukraine," he added.&lt;/p&gt;
+&lt;p&gt;During their meeting at Downing Street on Monday, Burnham and Zelensky met British families who have benefited from upper limb prosthetics designed and built in the UK by start-up Koalaa - a major supplier of rehabilitation centres in Ukraine.&lt;/p&gt;
+&lt;p&gt;The two leaders faced off in a ping pong game alongside two amputees who were using the prosthetics.&lt;/p&gt;
+&lt;p&gt;Burnham made Ukraine his first overseas visit as prime minister in August, having welcomed Zelensky to the UK as his first official international guest a month earlier.&lt;/p&gt;
+&lt;p&gt;In August, Burnham agreed to hand over blueprints for British-made components for the Scalp missile, a French version of the UK's Storm Shadow cruise missile, allowing Ukraine to produce the long-range weapon domestically.&lt;/p&gt;
+&lt;p&gt;Scalp missiles and its UK-produced version, the Storm Shadow, have already been provided to Kyiv by both Britain and France and used to hit military targets inside Russia.&lt;/p&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 02:52:20 GMT</pubDate>
+    </item>
     <item>
       <title>Multi-faith festive tree offensive, say Reform</title>
       <link>https://www.bbc.com/news/articles/cm20vzw5gxj0o</link>
